@@ -1,0 +1,13 @@
+services:
+  cli:
+    build: .
+    container_name: ccip-nft-cli
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+    env_file: .env
+    tty: true
+    stdin_open: true
+
+volumes:
+  node_modules:
